@@ -300,4 +300,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/BiswarupMukherjee2005/LeetCode-record/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/BiswarupMukherjee2005/LeetCode-record/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
